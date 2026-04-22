@@ -3,6 +3,7 @@
 Ce projet démontre l'intégration de code natif C++ dans une application Android en utilisant JNI et CMake. Il comprend diverses tâches de calcul, des benchmarks de performance et des techniques modernes d'enregistrement JNI.
 
 <img src="./demo/demo.gif" width="300" height="500">
+
 ## 🚀 Fonctionnalités Clés
 
 - **Hello World Natif** : Échange de chaînes de caractères de base entre C++ et Java.
