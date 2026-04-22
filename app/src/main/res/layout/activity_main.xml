@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/drk_tvHello"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hello JNI"
+            android:textSize="20sp"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/drk_tvFact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Factoriel"
+            android:textSize="20sp"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/drk_tvReverse"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reverse String"
+            android:textSize="20sp"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/drk_tvArray"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Somme tableau"
+            android:textSize="20sp"
+            android:paddingBottom="12dp" />
+
+        <TextView
+            android:id="@+id/drk_tvBenchmark"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Benchmark results"
+            android:textSize="20sp"
+            android:paddingTop="12dp"
+            android:textColor="#101010"/>
+
+        <TextView
+            android:id="@+id/drk_tvExtension"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Extension results"
+            android:textSize="18sp"
+            android:paddingTop="12dp"
+            android:textColor="#151516"/>
+
+    </LinearLayout>
+</ScrollView>
